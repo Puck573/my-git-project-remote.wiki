@@ -12,7 +12,7 @@
 
 ## Ссылка на прототип
 
-[Открыть прототип в Figma](https://www.figma.com/...)
+[Открыть прототип в Figma](https://www.figma.com/design/ojSfMFSrGTsDryFkSPAEfM/Untitled?node-id=0-1&t=RBWORcIOp3nbcu5k-1)
 
 ## Преимущества совместной работы в Figma
 
